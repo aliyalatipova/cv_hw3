@@ -1,0 +1,1 @@
+{"shape": [182, 700, 3], "pairs": [{"pair": [1, 0], "matches": 427, "inlier_ratio": 0.9953161592505855, "reprojection_px": 0.0001724199835751088}, {"pair": [2, 1], "matches": 366, "inlier_ratio": 0.9918032786885246, "reprojection_px": 0.00443485563940657}, {"pair": [3, 2], "matches": 369, "inlier_ratio": 0.991869918699187, "reprojection_px": 0.0019448543615641894}]}
